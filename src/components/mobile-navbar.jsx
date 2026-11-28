@@ -26,6 +26,7 @@ export default function MobileNavbar() {
     
     const mobileStyles = {
         fontFamily: 'Bebas Neue',
+        fontSize: '3.5vw',
         position: 'fixed',
         bottom: 0,
         top: 'auto',

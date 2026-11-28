@@ -5,8 +5,7 @@ import Navbar from 'react-bootstrap/Navbar';
 export default function DesktopNavbar() {
     const desktopStyles = {
             fontFamily: 'Bebas Neue',
-            fontSize: '4rem',
-            // marginBottom: '800px',
+            fontSize: '3.5vw',
             position: 'sticky',
             maxWidth: '100vw',
             top: '0',
@@ -24,10 +23,12 @@ export default function DesktopNavbar() {
 
     return(
         <>
-        <Navbar className="" style={desktopStyles}>
+        <Navbar  className="" style={desktopStyles}>
             <Container>
                 <Navbar.Brand >MorganClarke.Ca</Navbar.Brand>
-                <Nav className="me-auto text-end">
+                <Nav 
+                    className="desktop-nav me-auto text-end flex-nowrap align-items-center text-nowrap"
+                >
                     <Nav.Link href="#podcasts">Podcasts</Nav.Link>
                     <div style={{color: 'var(--white)'}}>|</div>
                     <Nav.Link href="#software">Software</Nav.Link>

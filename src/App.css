@@ -44,6 +44,7 @@ a {
     overflow-x: clip;
 }
 
+
 /* HEADERS */
 .hero-header {
     font-size: 15rem;
@@ -67,6 +68,7 @@ a {
 }
 
 
+/* MOBILE */
 @media (max-width: 767.98px) {
     body {
         padding-bottom: 48px;
@@ -91,6 +93,8 @@ a {
     }
 }
 
+
+/* ANIMATION */
 @keyframes slideLeft {
     from {
         transform: translateX(-100%);
