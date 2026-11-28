@@ -14,7 +14,7 @@ export default function Footer(){
     return(
         <div style={footerStyles}>
             <h5>©️ 2026 Morgan Clarke</h5>
-            <h6>Crazy enough, no generative AI was used to make this site.</h6>
+            <h6>Crazy enough, no agentic AI was used to make this site.</h6>
         </div>
     )
 }

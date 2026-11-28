@@ -1,5 +1,5 @@
 import HeroHeader from '../components/hero-header.jsx'
-import Header from '../components/header.jsx'
+import SubHeader from '../components/sub-header.jsx'
 import SquareCard from '../components/square-card.jsx'
 import WideCard from '../components/wide-card.jsx';
 import SideCard from '../components/side-card.jsx';
@@ -46,11 +46,13 @@ export default function Podcasts() {
     return(
         <>
         <div id="podcasts" style={{backgroundColor: 'var(--gold)'}}>
-            <HeroHeader title="Podcasts" color="var(--white)"/>
-            <Header title="Puzzle In A Thunderstorm" subtitle="Audio Engineer, Video Editor"/>
             <Container className="" style={{}}>
-
-                <Row sm={1} md={2} lg={3} className="my-3 g-5">
+                <Row>
+                    <HeroHeader title="Podcasts" color="var(--white)"/>
+                    <SubHeader title="Puzzle In A Thunderstorm" subtitle="Audio Engineer, Video Editor"/>
+                </Row>
+                
+                <Row sm={1} md={2} lg={3} className="my-3 gx-3 gx-md-5 gy-5">
                     {podcasts.map((podcast) => (
                     <Col key={podcast.title}>
                         <SquareCard
@@ -64,7 +66,7 @@ export default function Podcasts() {
                 ))}
                 </Row>
 
-                <Row className="my-3 g-5">
+                <Row className="my-3 gx-3 gx-md-5 gy-5">
                     <Col>
                         <WideCard
                             className=""
@@ -76,7 +78,7 @@ export default function Podcasts() {
                     </Col>
                 </Row>
 
-                <Row className="my-3 g-5">
+                <Row className="my-3 gx-3 gx-md-5 gy-5">
                     <Col>
                         <SideCard
                             className=""

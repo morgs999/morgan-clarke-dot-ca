@@ -1,5 +1,5 @@
 import HeroHeader from '../components/hero-header.jsx';
-import Header from '../components/header.jsx';
+import SubHeader from '../components/sub-header.jsx';
 import SquareCard from '../components/square-card.jsx'
 import WideCard from '../components/wide-card.jsx';
 import SideCard from '../components/side-card.jsx';
@@ -16,8 +16,8 @@ export default function Music() {
         {
             'file': '/audio/Bad-Dog-MASTER.wav',
             'img': '/hero.jpg',
-            'title': '',
-            'text': '',
+            'title': 'abc',
+            'text': 'def',
         }
     ]
 
@@ -25,26 +25,30 @@ export default function Music() {
         <>
         <div id="originalmusic" style={{backgroundColor: 'var(--white)'}}>
             
-            <HeroHeader 
-                title="Original Music"
-                style={{color: 'var(--dark)'}}
-            />
-
             <Container>
-                <Row sm={1} md={1} lg={2} className="my-3 g-5">
+                <Row>
+                    <HeroHeader 
+                        title="Original Music"
+                        style={{color: 'var(--dark)'}}
+                    />
+                </Row>
+
+                <Row sm={1} md={1} lg={2} className="my-3 gx-3 gx-md-5 gy-5">
                     {songs.map((song) => (
-                    <Col key={song.title}>
-                        <SideCard
-                            img={song.img}
-                            title={song.title}
-                            text={song.text}
+                        <Col key={song.title}>
+                            <SideCard
+                                img={song.img}
+                                title={song.title}
+                                text={song.text}
+                                />
+                            <Song 
+                                file={song.file}
                             />
-                        <Song 
-                            file={song.file}
-                        />
-                    </Col>
-                    ))}
-                    
+                        </Col>
+                        ))}
+                </Row>
+
+                <Row>
                     <Col>
                         <Carousel />
                     </Col>

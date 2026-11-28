@@ -4,26 +4,22 @@
     --gold: #fca503;
     --slate: #424242;
     --dark: #171717;
-    --navbar: 128px;
 }
 
 html {
-    scroll-padding-top: var(--navbar);
+    scroll-padding-top: 128px;
 }
 
 body {
     margin: auto;
-    /* background-image: url('assets/slatebackground.jpg'); */
-    /* background-repeat: repeat-y; */
-    /* background-color: var(--red); */
-    /* padding-top: var(--navbar); */
+    background-color: var(--white);
 }
 
 hr {
-    background-color: var(--slate);
+    background-color: var(--dark);
     border: none;
     height: 10px;
-    opacity: 100%;
+    opacity: 50%;
 }
 
 h1,
@@ -44,40 +40,54 @@ a {
     color: var(--white);
 }
 
-.hero-parallax {
-    position: relative;
-    height: 100vh;
-    height: 100svh;
-    clip-path: inset(0);
-}
-
-.hero-parallax__bg {
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    background-size: cover;
-    background-position: center;
-}
-
-.hero-parallax__content {
-    position: relative;
-    z-index: 0;
-    bottom: 0;
-    height: 100%;
-    display: flex;
-    align-items: end;
-    justify-content: center;
-    color: var(--slate);
-    font-size: 5em;
-}
-
 #orbstudios {
     overflow-x: clip;
 }
 
+/* HEADERS */
+.hero-header {
+    font-size: 15rem;
+    letter-spacing: -11px;
+    /* margin-left: 10%; */
+    transform: scaleY(1.25);
+}
+
+.sub-header {
+    color: white;
+}
+
+.sub-header h2 {
+    font-size: 7rem;
+    margin-bottom: 0.5rem;
+}
+
+.sub-header h3 {
+    font-size: 4.5rem;
+    margin-top: 0.5rem;
+}
+
+
 @media (max-width: 767.98px) {
     body {
-        padding-bottom: var(--navbar);
+        padding-bottom: 48px;
+    }
+
+    .hero-header {
+        font-size: 7rem;
+        letter-spacing: -2px;
+        margin-left: 0;
+        margin-top: 10%;
+        text-align: center;
+    }
+
+    .sub-header {
+        border: 1px solid white;
+        margin: 0 5%;
+    }
+
+    .sub-header h2,
+    .sub-header h3 {
+        font-size: 2rem;
     }
 }
 

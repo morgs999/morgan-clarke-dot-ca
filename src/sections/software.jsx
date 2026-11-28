@@ -1,5 +1,5 @@
 import HeroHeader from '../components/hero-header.jsx'
-import Header from '../components/header.jsx'
+import SubHeader from '../components/sub-header.jsx'
 import SquareCard from '../components/square-card.jsx'
 import WideCard from '../components/wide-card.jsx';
 import SideCard from '../components/side-card.jsx';
@@ -27,12 +27,14 @@ export default function Software() {
     return(
         <>
         <div id="software" className="" style={{backgroundColor: 'var(--slate)'}}>
-            <HeroHeader title="Software" color="var(--white)"/>
-            <Header title="Komo Dev" subtitle="Software Engineer, Founder"/>
-
+            
             <Container className="" style={{}}>
+                <Row>
+                    <HeroHeader title="Software" color="var(--white)"/>
+                    <SubHeader title="Komo Dev" subtitle="Software Engineer, Founder"/>
+                </Row>
 
-                <Row sm={1} lg={2} className="my-3 g-5">
+                <Row sm={1} lg={2} className="my-3 gx-3 gx-md-5 gy-5">
                     {software.map((soft) => (
                     <Col key={soft.title}>
                         <SideCard
@@ -45,13 +47,13 @@ export default function Software() {
                 ))}
                 </Row>
 
-                <Row className="my-3 g-5">
+                <Row className="my-3 gx-3 gx-md-5 gy-5">
                     <Col>
                         
                     </Col>
                 </Row>
 
-                <Row className="my-3 g-5">
+                <Row className="my-3 gx-3 gx-md-5 gy-5">
                     <Col>
                         
                     </Col>

@@ -8,6 +8,7 @@ export default function DesktopNavbar() {
             fontSize: '4rem',
             // marginBottom: '800px',
             position: 'sticky',
+            maxWidth: '100vw',
             top: '0',
             left: '0',
             right: '0',
@@ -23,7 +24,7 @@ export default function DesktopNavbar() {
 
     return(
         <>
-        <Navbar className="my-navbar" style={desktopStyles}>
+        <Navbar className="" style={desktopStyles}>
             <Container>
                 <Navbar.Brand >MorganClarke.Ca</Navbar.Brand>
                 <Nav className="me-auto text-end">

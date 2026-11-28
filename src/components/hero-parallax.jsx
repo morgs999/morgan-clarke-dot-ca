@@ -1,24 +1,37 @@
 export default function HeroParallax() {
-    
-    const styles = {
+
+    const heroParallax = {
+        position: 'relative',
+        height: '100vh',
+        height: '100svh',
+        clipPath: 'inset(0)',
+    }
+
+    const heroParallaxBg = {
         position: 'fixed',
         inset: '0',
         zIndex: '0',
-        backgroundImage: 'url(/public/hero.jpg)',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat',
         backgroundSize: 'cover',
-        height: '100vh',
-        height: '100svh'
+        backgroundPosition: 'center',
+        backgroundImage: 'url(/hero.jpg)',
+    }
+
+    const heroParallaxContent = {
+        position: 'relative',
+        zIndex: '0',
+        bottom: '0',
+        height: '100%',
+        display: 'flex',
+        alignItems: 'end',
+        justifyContent: 'center',
+        color: 'var(--slate)',
+        fontSize: '5em',
     }
     
     return(
-        <header className="hero-parallax">
-        <div
-            className="hero-parallax__bg"
-            style={{ backgroundImage: `url(/public/hero.jpg)` }}
-        />
-        <div className="hero-parallax__content">↓</div>
+        <header id="hero" style={heroParallax}>
+            <div style={heroParallaxBg}/>
+            <div style={heroParallaxContent}>↓</div>
         </header>
     )
 }
