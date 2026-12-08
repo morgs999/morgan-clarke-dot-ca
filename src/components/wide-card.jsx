@@ -30,7 +30,7 @@ export default function WideCard({img, title, text, link}) {
                         <h2>{title}</h2>
                     </Card.Title>
 
-                    <Card.Text>
+                    <Card.Text style={{whiteSpace: 'pre-line', fontFamily: 'Montserrat'}}>
                         {text}
                     </Card.Text>
 

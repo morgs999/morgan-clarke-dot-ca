@@ -17,6 +17,7 @@ export default function SubHeader({title, subtitle}) {
         <h3 
             style={{
                 marginTop: '-0.5rem',
+                fontSize: '3.5vw'
             }}
         >
             {subtitle}

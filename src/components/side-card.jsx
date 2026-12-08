@@ -1,6 +1,6 @@
 import { Button, Card, Row, Col } from 'react-bootstrap'
 
-export default function SideCard({img, title, text, link}) {
+export default function SideCard({img, title, text, link, stats}) {
 
     return(
         <>
@@ -33,12 +33,22 @@ export default function SideCard({img, title, text, link}) {
                             }}
                         >
                             <Card.Title style={{letterSpacing: '7.5px'}}>
-                                <h4>{title}</h4>
+                                <h2>{title}</h2>
                             </Card.Title>
-                            <Card.Text>
+                            <Card.Text style={{whiteSpace: 'pre-line', fontFamily: 'Montserrat'}}>
                                 {text}
                             </Card.Text>
-                            <Card.Link href={`https://${link}`} target="_blank">
+                            {stats?.listeners && (
+                                <Card.Text className="bebas-neue">
+                                    Over {stats.listeners} Lifetime Downloads
+                                </Card.Text>
+                            )}
+                            {stats?.episodes && (
+                                <Card.Text className="">
+                                    {stats.episodes} Episodes
+                                </Card.Text>
+                            )}
+                            <Card.Link className="montserrat" href={`https://${link}`} target="_blank">
                                 {link}
                             </Card.Link>
                         </Card.Body>

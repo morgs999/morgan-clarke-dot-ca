@@ -6,6 +6,22 @@
     --dark: #171717;
 }
 
+.bebas-neue {
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.montserrat {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.lato {
+    font-family: 'Lato', sans-serif;
+}
+
+.roboto {
+    font-family: 'Roboto', sans-serif;
+}
+
 html {
     scroll-padding-top: 128px;
 }
