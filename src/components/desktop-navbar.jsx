@@ -25,7 +25,15 @@ export default function DesktopNavbar() {
         <>
         <Navbar  className="" style={desktopStyles}>
             <Container>
-                <Navbar.Brand >MorganClarke.Ca</Navbar.Brand>
+                <Navbar.Brand >
+                    {/* MorganClarke.Ca */}
+                    <img
+                        src="/mclogowhite.png"
+                        alt="Morgan Clarke"
+                        className="d-inline-block align-middle"
+                        style={{ height: '5vw', minHeight: '30px', width: 'auto' }}
+                    />
+                </Navbar.Brand>
                 <Nav 
                     className="desktop-nav me-auto text-end flex-nowrap align-items-center text-nowrap"
                 >

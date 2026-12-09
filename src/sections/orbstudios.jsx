@@ -32,7 +32,7 @@ export default function OrbStudios() {
                             height: '100svh',
                             paddingBottom: '60px',
                             zIndex: 1,
-                            pointerEvents: 'none',
+                            // pointerEvents: 'none',
                         }}
                     >
                         <div
@@ -57,6 +57,7 @@ export default function OrbStudios() {
                                 }}>
                                     {orbText}
                             </h5>
+                            <a href="https://orbstudios.ca" target="_blank">www.orbstudios.ca</a>
 
 
                         </div>
