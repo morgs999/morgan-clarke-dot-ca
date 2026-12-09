@@ -7,7 +7,7 @@ import SideCard from '../components/side-card.jsx';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import { software } from '../data/software.js';
+import { komoSoftware, freelanceSoftware } from '../data/softwareData.jsx';
 
 export default function Software() {
 
@@ -22,7 +22,7 @@ export default function Software() {
                 </Row>
 
                 <Row xs={1} lg={2} className="my-3 gx-3 gx-md-5 gy-5">
-                    {software.map((soft) => (
+                    {komoSoftware.map((soft) => (
                     <Col key={soft.title}>
                         <CarouselCard
                             imgOne={soft.imgOne}
@@ -38,9 +38,21 @@ export default function Software() {
                 </Row>
 
                 <Row className="my-3 gx-3 gx-md-5 gy-5">
-                    <Col>
-                        
+                        <SubHeader title="Freelance Work" subtitle="Software Engineer"/>
+                    <Row className="my-3">
+                    <Col className="my-3 gx-3">
+                        {freelanceSoftware.map((soft)=>(
+                            <SideCard 
+                                key={soft.title}
+                                img={soft.img}
+                                title={soft.title}
+                                text={soft.text}
+                                link={soft.link}
+                                tech={soft.tech}
+                            />
+                        ))}
                     </Col>
+                        </Row>
                 </Row>
 
                 <Row className="my-3 gx-3 gx-md-5 gy-5">
@@ -50,6 +62,7 @@ export default function Software() {
                 </Row>
                 
             </Container>
+            <div className="my-5"/>
         </div>
         </>
     )

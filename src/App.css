@@ -83,6 +83,11 @@ a {
     margin-top: 0.5rem;
 }
 
+.orb-sticky {
+    padding-top: 20svh;
+}
+
+
 
 /* MOBILE */
 @media (max-width: 767.98px) {
@@ -106,6 +111,10 @@ a {
     .sub-header h2,
     .sub-header h3 {
         font-size: 2rem;
+    }
+
+    .orb-sticky {
+        padding-top: 5vh;
     }
 }
 

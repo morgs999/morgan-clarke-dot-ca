@@ -7,7 +7,7 @@ import DownloadCounter from '../components/download-counter.jsx';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import {puzzlePodcasts, otherPodcasts} from '../data/podcasts.js';
+import {puzzlePodcasts, otherPodcasts} from '../data/podcastsData.jsx';
 
 export default function Podcasts() {
     const dnd = 1500000;

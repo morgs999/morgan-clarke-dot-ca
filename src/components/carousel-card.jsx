@@ -1,4 +1,4 @@
-import { Button, Card, Carousel } from 'react-bootstrap';
+import { Button, Card, Carousel, OverlayTrigger, Tooltip } from 'react-bootstrap';
 
 export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blurb, link, visitors}){
     return(
@@ -11,7 +11,7 @@ export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blu
             <Carousel>
                 {[imgOne, imgTwo, imgThree].map((src, index) => (
                     <Carousel.Item key={index}>
-                        <img
+                        <video
                             className="d-block w-100"
                             src={src}
                             alt={`${title} slide ${index + 1}`}
@@ -20,6 +20,10 @@ export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blu
                                 objectFit: 'contain',
                                 backgroundColor: 'black',
                             }}
+                            autoPlay
+                            muted
+                            loop
+                            playsInline
                         />
                     </Carousel.Item>
                 ))}
@@ -28,9 +32,19 @@ export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blu
             <Card.Body>
                 <Card.Title style={{letterSpacing: '7.5px'}}><h4>{title}</h4></Card.Title>
                 
-                <Card.Text className="bebas-neue fs-4">
-                    {tech}
-                </Card.Text>
+                <div className="fs-2 d-flex flex-wrap gap-3 mb-3">
+                    {tech.map((item) => (
+                        <OverlayTrigger
+                            key={item.text}
+                            placement="top"
+                            overlay={<Tooltip>{item.text}</Tooltip>}
+                        >
+                            <span tabIndex={0} aria-label={item.text}>
+                                {item.icon}
+                            </span>
+                        </OverlayTrigger>
+                    ))}
+                </div>
 
                 <Card.Text 
                     className="montserrat"
@@ -39,7 +53,7 @@ export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blu
                     {blurb}
                 </Card.Text>
             
-                <Card.Link className="montserrat">
+                <Card.Link className="montserrat" href={`https://${link}`} target="_blank">
                     {link}
                 </Card.Link>
             </Card.Body>
