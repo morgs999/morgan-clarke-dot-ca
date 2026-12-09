@@ -69,7 +69,7 @@ export const komoSoftware = [
         "imgOne": 'eggfarm1.webm',
         "imgTwo": 'eggfarm2.webm',
         "imgThree": 'eggfarm3.webm',
-        "title": 'Egg Farm App',
+        "title": 'Egg Farmers of Canada Mobile App',
         "tech": [
             { text: 'React JS', icon: <SiReact /> },
             { text: 'Progressive Web App', icon: <SiPwa /> },
@@ -80,7 +80,10 @@ export const komoSoftware = [
         ],
         "link": 'egg-farm-app-production.up.railway.app/',
         "blurb": `
-            An app designed for egg farmers audit reports
+            Our application is the tool that egg farmers need, and that the SCSC program is missing.
+
+            Our application is built with low-level connectivity in mind, offering peace of mind again to both farmers and auditors.  Farmers can go about their everyday record keeping with no cell phone signal, and ensure that their records will be saved locally and then to our database when their connectivity is restored.  Auditors can ensure that records cannot be manipulated to bypass regulation, and are accessible “for all time”.
+
         `,
         "vistors": 100
 

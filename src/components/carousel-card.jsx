@@ -30,7 +30,7 @@ export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blu
             </Carousel>
 
             <Card.Body>
-                <Card.Title style={{letterSpacing: '7.5px'}}><h4>{title}</h4></Card.Title>
+                <Card.Title style={{letterSpacing: '4.5px'}}><h4 style={{color: 'var(--red)'}}>{title}</h4></Card.Title>
                 
                 <div className="fs-2 d-flex flex-wrap gap-3 mb-3">
                     {tech.map((item) => (
@@ -39,7 +39,7 @@ export default function CarouselCard({imgOne, imgTwo, imgThree, title, tech, blu
                             placement="top"
                             overlay={<Tooltip>{item.text}</Tooltip>}
                         >
-                            <span tabIndex={0} aria-label={item.text}>
+                            <span style={{color: 'var(--gold)'}} tabIndex={0} aria-label={item.text}>
                                 {item.icon}
                             </span>
                         </OverlayTrigger>

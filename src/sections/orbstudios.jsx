@@ -19,6 +19,7 @@ export default function OrbStudios() {
             <Container>
                 <Row>
                     <HeroHeader title="Orb Studios" color="var(--white)" />
+                    <SubHeader subtitle="Co-Owner, Studio Manager, Web Dev" />
                 </Row>
 
                 <Row>

@@ -64,5 +64,23 @@ export const otherPodcasts = [
             `,
             "link": 'www.citationpod.com',
             "services": "Initial Podcast Consultation"
+        },
+        {
+            "img": '/dampa.jpeg',
+            "title": 'Dallas Academy of Music & Performing Arts',
+            "text": `
+                Performing arts education for ages 18 months to adult — private lessons, group classes, musical theatre, and summer camps in the heart of Dallas.
+            `,
+            "link": 'www.dallasacademyofmusic.com/',
+            "services": "Original Recording, Initial Podcast Consultation, Original Music"
+        },
+        {
+            "img": '/inkredulous.jpg',
+            "title": 'InKredulous',
+            "text": `
+                Produced and presented by Andy Wilson, InKredulous is the Merseyside Skeptic's Societies skeptical, satirical, comedy panel show, inspired by broadcast stalwarts Have I Got News For You and The News Quiz.
+            `,
+            "link": 'merseysideskeptics.org.uk/podcasts/inkredulous',
+            "services": "Audio Engineering, Audio Editing"
         }
 ]
