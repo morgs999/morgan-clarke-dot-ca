@@ -15,13 +15,12 @@ export default function SpotifyCard({id, credits}) {
                     style={{borderRadius:"20px"}} 
                     src={`https://open.spotify.com/embed/album/${id}`}
                     width="100%" 
-                    height="362" 
+                    height="352" 
                     frameBorder="0" 
                     allowFullScreen="" 
                     allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
                     loading="lazy"
                 />
-
                 <Card.Body
                     className="rounded-5 shadow-lg"
                     style={{
@@ -29,6 +28,7 @@ export default function SpotifyCard({id, credits}) {
                         backgroundColor: 'var(--dark)'
                     }}
                 >
+
 
                     <Card.Title
                         className="m-1 p-1"

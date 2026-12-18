@@ -158,13 +158,9 @@ export const freelanceSoftware = [
     {
         'img': 'insurasee.jpeg',
         'title': 'Insurasee',
-        'text': 'Written by the company:  See the same risk data that home insurers use to deny, cancel, or change your premiums. With climate change making it harder to insure your home, be prepared with Insurasee.',
+        'text': 'See the same risk data that home insurers use to deny, cancel, or change your premiums. With climate change making it harder to insure your home, be prepared with Insurasee.',
         // 'link': '',
         'tech': [
-            {
-                'text': 'React JS',
-                'icon': <SiReact />,
-            },
             {
                 'text': 'MongoDB',
                 'icon': <SiMongodb />,
@@ -172,7 +168,12 @@ export const freelanceSoftware = [
             {
                 'text': 'Express',
                 'icon': <SiExpress />,
-            },{
+            },
+            {
+                'text': 'React JS',
+                'icon': <SiReact />,
+            },
+            {
                 'text': 'Node.js',
                 'icon': <SiNodedotjs />,
             },

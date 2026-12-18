@@ -1,6 +1,6 @@
 import { Card } from 'react-bootstrap';
 
-export default function Song({file, title, genre}) {
+export default function Song({file, title, genre, link}) {
     const songStyles = {
         width: '100%',
         borderRadius: '0',
@@ -34,7 +34,11 @@ export default function Song({file, title, genre}) {
 
                     <audio src={file} style={songStyles} controls controlsList="nodownload" preload="metadata" loading="lazy"/>
 
-
+                    {link && (
+                        <Card.Link>
+                            {link}
+                        </Card.Link>
+                    )}
 
                 </Card.Body>
 

@@ -58,7 +58,7 @@ export default function Podcasts() {
 
                                 Currently through 3 seasons and several one shot episodes we've kept listeners laughing and crying in equal measure (only because we play so badly).
                             `}
-                            link="patreon.com/dndminus"
+                            link="www.patreon.com/cw/danddminus"
                             stats={{listeners: "1.6 million"}}
                         />
                     </Col>
@@ -69,6 +69,7 @@ export default function Podcasts() {
                             className=""
                             img="/liveboard.JPG"
                             title="Live Shows"
+                            link="www.godawfulmovieslive.com"
                             text={`
                             We have performed live podcast shows in some of the largest cities and skeptical conferences in the world.
 
