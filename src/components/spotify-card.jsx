@@ -1,5 +1,4 @@
 import { Button, Card, Row, Col, OverlayTrigger, Tooltip } from 'react-bootstrap'
-import Spotify from './spotify.jsx';
 
 export default function SpotifyCard({id, credits}) {
 
