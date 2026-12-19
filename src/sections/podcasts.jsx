@@ -4,9 +4,7 @@ import SquareCard from '../components/square-card.jsx'
 import WideCard from '../components/wide-card.jsx';
 import SideCard from '../components/side-card.jsx';
 import DownloadCounter from '../components/download-counter.jsx';
-import Container from 'react-bootstrap/Container';
-import Row from 'react-bootstrap/Row';
-import Col from 'react-bootstrap/Col';
+import { Container, Row, Col } from 'react-bootstrap';
 import {puzzlePodcasts, otherPodcasts} from '../data/podcastsData.jsx';
 
 export default function Podcasts() {

@@ -1,8 +1,5 @@
 import HeroHeader from '../components/hero-header.jsx'
 import SubHeader from '../components/sub-header.jsx'
-import SquareCard from '../components/square-card.jsx'
-import WideCard from '../components/wide-card.jsx';
-import SideCard from '../components/side-card.jsx';
 import SideParallax from '../components/side-parallax.jsx';
 import { Container, Row, Col } from 'react-bootstrap';
 

@@ -1,15 +1,10 @@
 import HeroHeader from '../components/hero-header.jsx';
 import SubHeader from '../components/sub-header.jsx';
-import SquareCard from '../components/square-card.jsx'
 import WideCard from '../components/wide-card.jsx';
 import SideCard from '../components/side-card.jsx';
 import Song from '../components/song.jsx';
-import Spotify from '../components/spotify.jsx';
 import SpotifyCard from '../components/spotify-card.jsx';
-import Carousel from '../components/carousel.jsx';
-import Container from 'react-bootstrap/Container';
-import Row from 'react-bootstrap/Row';
-import Col from 'react-bootstrap/Col';
+import { Container, Row, Col } from 'react-bootstrap';
 import { beats, mixes, gameScores, filmScores, podcastThemes, olympusRecordsSongs } from '../data/songData.jsx';
 
 export default function Music() {
