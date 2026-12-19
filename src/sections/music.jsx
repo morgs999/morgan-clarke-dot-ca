@@ -129,7 +129,7 @@ export default function Music() {
 
                                     BUZZED! is a perfect match for comedy leaning venues, late-night stages and festivals, featuring 16 original tunes from four fab composers and book and lyrics by ace storyteller, Cj Critt.
                                     `}
-                                link="https://cjcritt.com/buzzed/"
+                                link="www.cjcritt.com/buzzed/"
                         />
                    
                     </Col>
